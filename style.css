@@ -1,0 +1,382 @@
+:root {
+    --item_bg_color: "#2A2A2A"
+}
+
+.home_logo {
+    width: 25px;
+    height: 25px;
+    border: 2px solid #2A2A2A;
+    border-radius: 90px;
+    padding: 10px;
+    background-color: var(--item_bg_color)
+}
+.home_logo:hover{
+   color: white;
+    transform: scale(1.1);
+}
+
+
+.search_box {
+    width: auto;
+    height: 40px;
+    background-color: #2A2A2A;
+    border: 1px solid #2A2A2A;
+    border-radius: 20px;
+    position: relative;
+    right: 25px;
+    display: flex;
+
+}
+
+.search_input_style {
+    border: none;
+    position: relative;
+    right: 5px;
+    border-radius: 10px;   
+    background-color: #2A2A2A;
+    color: rgb(221, 217, 217);
+    font-size: 18px;
+    font-weight: 400;
+
+
+}
+.search_input_style:focus{
+    border: none;
+    outline: none;
+  background-color: #2A2A2A;
+ 
+}
+
+
+.search_icon {
+    padding: 10px;
+    width: 20px;
+    height: 20px;
+}
+
+.search_icon:hover {
+    color: white;
+    transform: scale(1.1);
+}
+
+
+/* .search_span{
+    color:  rgb(221, 217, 217);
+    font-size: 18px;
+    font-weight: 400; 
+    margin-top: 10px;
+   
+} */
+
+/* .browse_img {
+    width: 25px;
+    height: 25px;
+    padding: 10px;
+    filter: invert(1);
+    position: relative;
+    left: 115px;
+
+} */
+
+.button_containers {
+    display: flex;
+    justify-content: center;
+    margin-left: 110px;
+
+}
+
+.btn_decor {
+    border-width: 0px;
+    background-color: black;
+    font-size: 16px;
+    color: rgb(221, 217, 217);
+    ;
+    margin: 5px;
+    font-weight: bolder;
+    line-height: 4px;
+
+
+}
+
+.btn_decor:hover {
+    color: white;
+    transform: scale(1.1);
+}
+
+.download_container {
+    display: flex;
+    gap: 10px;
+
+}
+
+.install_btn {
+    background-color: var(--item_bg_color);
+    color: rgb(221, 217, 217);
+    border-width: 0px;
+    font-size: 13px;
+    font-weight: bolder;
+    line-height: 4px;
+}
+
+.download_logo {
+    margin-top: 16px;
+    width: 15px;
+    height: 15px;
+
+
+}
+
+.download_container:hover {
+    color: white;
+    transform: scale(1.1);
+
+}
+
+.sign_up {
+    border-width: 0px;
+    background-color: var(--item_bg_color);
+    font-size: 15px;
+    color: rgb(221, 217, 217);
+    font-weight: bolder;
+}
+
+.sign_up:hover {
+    transform: scale(1.1);
+}
+
+.login_btn {
+    width: 100px;
+    border-radius: 90px;
+    padding: 10px;
+    font-size: medium;
+    font-weight: bolder;
+    background-color: white;
+
+}
+
+.login_btn:hover {
+    background-color: rgb(243, 244, 245);
+    transform: scale(1.1);
+}
+
+
+.box_1 {
+
+    border: 2px solid rgb(179, 179, 179);
+    width: 25vw;
+    height: auto;
+    padding: 10px;
+    border-radius: 10px;
+    border-width: 0px;
+    background-color: #121212;
+
+}
+
+.yl_decor {
+    color: white;
+    font-size: 16px;
+    font-weight: 800;
+
+}
+
+.add_img {
+    width: 17px;
+    height: 17px;
+    filter: invert(.3);
+
+}
+
+.main_flex {
+    margin-top: 10px;
+    display: flex;
+    gap: 20px;
+
+}
+
+.box_2 {
+    border: 2px solid rgb(179, 179, 179);
+    width: 75vw;
+    height: 80vh;
+    padding: 10px;
+    border-radius: 10px;
+    color: white;
+    background-color: #121212;
+    border-width: 0px;
+    overflow: auto;
+
+}
+
+.div_firstbox_element {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+
+.box_1_card {
+    margin-top: 45px;
+    border: 2px solid rgb(179, 179, 179);
+    background-color: rgb(179, 179, 179);
+    border-radius: 10px;
+    width: auto;
+    height: auto;
+    color: white;
+    padding: 10px;
+    background-color: #1f1f1f;
+    border-width: 0px;
+
+
+}
+
+.span_1 {
+    font-size: 20px;
+}
+
+.span_2 {
+    margin-top: 15px;
+    font-size: 15px;
+}
+
+.create_playlist_btn {
+    margin-top: 15px;
+    font-size: 15px;
+    padding: 5px;
+    border-radius: 20px;
+    font-weight: bold;
+    border-width: 0px;
+    background-color: white;
+}
+
+.create_playlist_btn:hover {
+    background-color: rgb(243, 244, 245);
+    transform: scale(1.1);
+}
+
+footer {
+    margin-top: 40px;
+    font-size: 12px;
+    display: flex;
+    gap: 20px;
+    color: rgb(122, 123, 124);
+    flex-wrap: wrap;
+}
+
+.box_1_lang_btn {
+    background-color: #1f1f1f;
+    color: white;
+    padding: 5px;
+    border-radius: 15px;
+    margin-top: 30px;
+    border: 0.1px solid white;
+    width: 100px;
+    height: 50x;
+    margin-left: 10px;
+    font-weight: bolder;
+
+}
+
+.box_1_lang_btn:hover {
+    transform: scale(1.1);
+}
+
+
+.box_2_container_1 {
+    margin: 10px;
+    display: flex;
+    gap: 10px;
+    flex-wrap: nowrap;
+
+}
+
+.box_2_container_2 {
+    margin: 10px;
+    display: flex;
+    gap: 5px;
+    flex-wrap: nowrap;
+
+}
+
+.box_2_container_3 {
+    margin: 10px;
+    display: flex;
+    gap: 10px;
+    flex-wrap: nowrap;
+
+}
+
+.box_2_container_4 {
+    margin: 10px;
+    display: flex;
+    gap: 10px;
+    flex-wrap: nowrap;
+
+}
+
+.box_2_container_5 {
+    margin: 10px;
+    display: flex;
+    gap: 10px;
+    flex-wrap: nowrap;
+
+}
+
+
+
+
+.grid_container {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    grid-template-rows: auto auto auto auto auto;
+    row-gap: 10px;
+
+    border: 0.2px solid darkgrey;
+    border-top-width: 0.2px;
+    border-bottom-width: 0.2px;
+    border-left-width: 0px;
+    border-right-width: 0px;
+
+    margin-top: 60px;
+    padding: 30px;
+}
+
+.item_1 {
+    color: white;
+    font-weight: 700;
+    font-size: 18px;
+
+}
+
+.item_2 {
+    color: rgb(179, 179, 179);
+    font-size: 16px;
+    font-weight: 400px;
+
+}
+
+.item_2:hover {
+    text-decoration: underline;
+    color: white;
+}
+
+.playbar_container {
+    margin: 10px 2px;
+    width: 44vh;
+
+    border: 1px solid rgb(52, 121, 52);
+    position: sticky;
+    border-radius: 10px;
+    padding: 2px;
+
+}
+
+
+.seek_bar {
+    width: 15px;
+    height: 15px;
+    border: 2px solid green;
+    border-radius: 100px;
+    position: relative;
+    bottom: 32px;
+    left: 10px;
+    background-color: darkgreen;
+
+}

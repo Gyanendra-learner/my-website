@@ -1,0 +1,46 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    user-select: none;       /* Standard */
+   -webkit-user-select: none; /* Chrome/Safari */
+   -moz-user-select: none;    /* Firefox */
+  -ms-user-select: none;     /* IE/Edge */
+}
+
+
+
+
+
+body{
+    background-color: black;
+      font-family: 'Montserrat', sans-serif;
+      overflow-y: hidden;      
+    /* hiding the vertical scroll bar */
+    }
+nav{
+    /* border: 2px solid red; */
+    margin: 10px 20px; /*top-bottom left-right*/
+    display: flex;
+    /* position: fixed; */
+    gap: 40px;
+}
+
+.invert{
+    /*makes the image white  */
+    filter: invert(1); 
+    
+}
+
+.flex{
+  display: flex;
+}
+ /* hr {
+  margin-top: 50px;
+  border: none;          
+  height: 3px;           
+  background-color: #333; 
+} 
+ */
+
+
+
