@@ -25,7 +25,7 @@ This project demonstrates my foundational skill in HTML,CSS and basic JavaScript
 
 
 ## 🌐 Live Demo of Project 
-👉 [Hosted through Netlify ,open the link given beside](https://spotifyclone-in.netlify.app/)
+👉 [View on Netlify](https://spotifyclone-in.netlify.app/)
 
 
  **Note:** Best viewed on desktop. I'm actively learning responsive design techniques to enhance mobile compatibility in future updates.
